@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /afisha/tickets/
+Disallow: /search/
+Disallow: /admin/
+
+Sitemap: https://alina-beep-ai.github.io/teatr-example/sitemap.xml
